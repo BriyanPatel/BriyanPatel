@@ -12,8 +12,6 @@ Free, open-source components for Vercel's UI SDK. Quiet by default, lively when 
 
 ---
 
-![Briyan Patel — backend, Gen AI and interfaces](https://capsule-render.vercel.app/api?type=waving&color=0:0b0e14,50:0f766e,100:6d28d9&height=210&section=header&text=BRIYAN%20PATEL&fontSize=48&fontColor=ffffff&fontAlignY=35&animation=twinkling&desc=Backend%20%2B%20Gen%20AI%20%2B%20interfaces&descAlignY=58)
-
 ![Briyan Patel — full-stack, backend and Gen AI developer](https://raw.githubusercontent.com/BriyanPatel/BriyanPatel/main/assets/banner.gif)
 
 ![Interfaces in motion. Backends built to last. AI that does real work.](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=22C55E&center=true&vCenter=true&width=700&lines=Interfaces+in+motion.;Backends+built+to+last.;AI+that+does+real+work.)
